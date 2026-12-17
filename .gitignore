@@ -1,0 +1,12 @@
+# Build products: the binaries are attached to GitHub Releases, never committed
+*.xcframework
+*.zip
+
+# Xcode / Swift Package Manager
+.swiftpm/
+.build/
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
