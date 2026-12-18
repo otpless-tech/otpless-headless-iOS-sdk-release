@@ -18,7 +18,7 @@ Pod::Spec.new do |s|
   s.author           = { 'Otpless' => 'sparsh.chadha@otpless.com' }
   s.source           = {
     :http   => 'https://github.com/otpless-tech/otpless-headless-iOS-sdk-release/releases/download/4.0.0/OtplessBM-4.0.0.zip',
-    :sha256 => '00ec0bb99e207848ad4bdc1aef0a6977e65a98c33bbe2edd9f03fe97c84d02f9'
+    :sha256 => '6767589d9c9ade8d3e13b2d1b171df73027532ad0357b847f7581de0ab630aec'
   }
   s.social_media_url = 'https://twitter.com/otpless'
   s.ios.deployment_target = '15.0'
