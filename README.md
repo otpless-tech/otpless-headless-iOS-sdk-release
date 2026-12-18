@@ -31,27 +31,6 @@ For the full integration guide, see the [OTPLESS iOS Headless SDK documentation]
    | `OtplessBMFacebook` | you use native Facebook login (brings in the Facebook SDK) |
    | `OtplessBMGoogle` | you use native Google sign-in (brings in Google Sign-In) |
 
-### CocoaPods
-
-Add the SDK to your `Podfile`:
-
-```ruby
-# Core only
-pod 'OtplessBM/Core', :git => 'https://github.com/otpless-tech/otpless-headless-iOS-sdk-release.git', :tag => '4.0.0'
-
-# Optional: native Facebook login and/or Google sign-in
-pod 'OtplessBM/FacebookSupport', :git => 'https://github.com/otpless-tech/otpless-headless-iOS-sdk-release.git', :tag => '4.0.0'
-pod 'OtplessBM/GoogleSupport', :git => 'https://github.com/otpless-tech/otpless-headless-iOS-sdk-release.git', :tag => '4.0.0'
-```
-
-Then run:
-
-```bash
-pod install
-```
-
-OtplessBM is a static framework. If a pod of your own depends on OtplessBM, set `s.static_framework = true` in its podspec.
-
 ## Integration
 
 1. **Configure `Info.plist`**
@@ -119,7 +98,7 @@ See the [documentation](https://otpless.com/docs/frontend-sdks/app-sdks/ios/new/
 
 ## Facebook and Google login
 
-Native Facebook login and Google sign-in are optional add-ons (`OtplessBMFacebook` / `OtplessBMGoogle` in Swift Package Manager, `OtplessBM/FacebookSupport` / `OtplessBM/GoogleSupport` in CocoaPods). Without the add-on, the SDK returns an error saying which product or subspec to add.
+Native Facebook login and Google sign-in are optional add-ons: add the `OtplessBMFacebook` and/or `OtplessBMGoogle` products. Native login also needs Facebook / Google enabled for your app in the OTPLESS dashboard. Without the add-on or that setting, the login uses the web flow instead.
 
 ## Changelog
 
