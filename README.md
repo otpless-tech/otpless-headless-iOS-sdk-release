@@ -22,7 +22,7 @@ For the full integration guide, see the [OTPLESS iOS Headless SDK documentation]
    https://github.com/otpless-tech/otpless-headless-iOS-sdk-release
    ```
 
-3. Choose **Exact Version** `4.0.0` (or **Up to Next Major Version** from `4.0.0`).
+3. Choose **Exact Version** `4.0.1` (or **Up to Next Major Version** from `4.0.1`).
 4. Add the products your app needs:
 
    | Product | Add it when |
